@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Info-Seite für die alte Adresse limason17.github.io/Investment-Dashboard/ (öffentliches Repo nur mit diesen Dateien). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Depot: new address</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #08090c; color: #e8e9ec;
+      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 420px; padding: 32px 24px; text-align: center; }
+    h1 { font-size: 22px; margin: 0 0 12px; }
+    p { margin: 0 0 16px; color: #b4b7bf; }
+    a.link { display: inline-block; margin: 4px 0 20px; padding: 12px 20px; border-radius: 10px; background: #2f6bff;
+      color: #fff; font-weight: 600; text-decoration: none; word-break: break-all; }
+    small { color: #80848e; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 data-t="title">Depot has a new address</h1>
+    <p data-t="intro">From now on, open the app here:</p>
+    <a class="link" href="https://liam-depot.pages.dev/">liam-depot.pages.dev</a>
+    <p data-t="same">Everything works exactly as before. Your account and all your data stay the same.</p>
+    <small data-t="hint">Save the new address. If you installed the app, install it again from the new address.</small>
+  </main>
+  <script>
+    // Texte je Sprache des Browsers; Englisch ist die Vorgabe.
+    var T = {
+      de: {
+        title: 'Depot hat eine neue Adresse',
+        intro: 'Öffne die App ab jetzt hier:',
+        same: 'Alles funktioniert genau so wie bisher. Dein Konto und alle deine Daten bleiben gleich.',
+        hint: 'Speichere die neue Adresse. Hast du die App installiert, installiere sie neu von der neuen Adresse.',
+      },
+      fr: {
+        title: 'Depot a une nouvelle adresse',
+        intro: 'Ouvre désormais l’application ici :',
+        same: 'Tout fonctionne exactement comme avant. Ton compte et toutes tes données restent les mêmes.',
+        hint: 'Enregistre la nouvelle adresse. Si tu as installé l’application, installe-la à nouveau depuis la nouvelle adresse.',
+      },
+      es: {
+        title: 'Depot tiene una nueva dirección',
+        intro: 'A partir de ahora, abre la aplicación aquí:',
+        same: 'Todo funciona exactamente igual que antes. Tu cuenta y todos tus datos siguen siendo los mismos.',
+        hint: 'Guarda la nueva dirección. Si instalaste la aplicación, vuelve a instalarla desde la nueva dirección.',
+      },
+      pt: {
+        title: 'O Depot tem um novo endereço',
+        intro: 'A partir de agora, abre a aplicação aqui:',
+        same: 'Tudo funciona exatamente como antes. A tua conta e todos os teus dados continuam iguais.',
+        hint: 'Guarda o novo endereço. Se instalaste a aplicação, instala-a novamente a partir do novo endereço.',
+      },
+      ar: {
+        title: 'لدى Depot عنوان جديد',
+        intro: 'افتح التطبيق من الآن هنا:',
+        same: 'كل شيء يعمل تمامًا كما كان من قبل. يبقى حسابك وجميع بياناتك كما هي.',
+        hint: 'احفظ العنوان الجديد. إذا كنت قد ثبّتّ التطبيق، فثبّته مرة أخرى من العنوان الجديد.',
+      },
+      hi: {
+        title: 'Depot का नया पता है',
+        intro: 'अब से ऐप यहाँ खोलें:',
+        same: 'सब कुछ पहले की तरह ही काम करता है। आपका खाता और आपका सारा डेटा वैसा ही रहता है।',
+        hint: 'नया पता सहेजें। अगर आपने ऐप इंस्टॉल किया है, तो उसे नए पते से फिर से इंस्टॉल करें।',
+      },
+      ja: {
+        title: 'Depot のアドレスが変わりました',
+        intro: '今後はこちらからアプリを開いてください：',
+        same: 'すべてこれまでとまったく同じように動作します。アカウントとすべてのデータはそのままです。',
+        hint: '新しいアドレスを保存してください。アプリをインストールしている場合は、新しいアドレスから再インストールしてください。',
+      },
+      ko: {
+        title: 'Depot의 주소가 바뀌었습니다',
+        intro: '이제부터 여기에서 앱을 여세요:',
+        same: '모든 기능이 이전과 똑같이 작동합니다. 계정과 모든 데이터는 그대로 유지됩니다.',
+        hint: '새 주소를 저장하세요. 앱을 설치했다면 새 주소에서 다시 설치하세요.',
+      },
+      zh: {
+        title: 'Depot 有了新地址',
+        intro: '从现在起，请在这里打开应用：',
+        same: '一切功能与以前完全相同。你的账户和所有数据保持不变。',
+        hint: '请保存新地址。如果你安装了应用，请从新地址重新安装。',
+      },
+    }
+    var lang = (navigator.language || 'en').slice(0, 2).toLowerCase()
+    var t = T[lang]
+    if (t) {
+      document.documentElement.lang = lang
+      if (lang === 'ar') document.documentElement.dir = 'rtl'
+      document.title = 'Depot: ' + t.title
+      document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t[el.getAttribute('data-t')] })
+    }
+  </script>
+</body>
+</html>
